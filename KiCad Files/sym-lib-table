@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "SYMBOL-EXTRA")(type "KiCad")(uri "${KIPRJMOD}/SYMBOL-EXTRA.kicad_sym")(options "")(descr ""))
+  (lib (name "HALL EFFECT SENSOR")(type "KiCad")(uri "${KIPRJMOD}/librarySYM/HALL EFFECT SENSOR.kicad_sym")(options "")(descr ""))
+)
